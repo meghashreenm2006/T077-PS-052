@@ -78,4 +78,7 @@ Watch the complete project demonstration:
 [Click here to watch T077-PS-052 – Cold-Chain Shipment Temperature Compliance and Claims Engine]
 https://drive.google.com/file/d/1yMSrAdP_b7oLk5vTwQuHkC2cSY3WpqQi/view?usp=sharing
 
+Design Document.
+https://github.com/meghashreenm2006/T077-PS-052/blob/main/Design_Document.pdf
+
 
